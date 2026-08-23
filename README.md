@@ -18,12 +18,3 @@ portfolio/
 └── README.md
 ```
 
-## Run Locally
-
-Open `index.html` in any browser, or serve with:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit http://localhost:8000.

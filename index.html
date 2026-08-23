@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ke Zifeng — Undergraduate at Harbin Institute of Technology (Shenzhen). Personal portfolio and introduction." />
+  <title>Ke Zifeng — Personal Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#home">K<span>Z</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero__inner">
+      <p class="hero__eyebrow">Hello, my name is</p>
+      <h1 class="hero__title">Ke Zifeng<span class="hero__dot">.</span></h1>
+      <h2 class="hero__subtitle">Undergraduate at <span class="accent">Harbin Institute of Technology (Shenzhen)</span></h2>
+      <p class="hero__text">
+        I am a computer science undergraduate passionate about algorithms, data structures,
+        and building clean, efficient systems. Welcome to my corner of the internet.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#skills">View My Skills</a>
+        <a class="btn btn--ghost" href="#contact">Get In Touch</a>
+      </div>
+    </div>
+    <a class="hero__scroll" href="#about" aria-label="Scroll to about section">
+      <span>scroll</span>
+      <div class="hero__mouse"><span></span></div>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="section__head">
+      <span class="section__num">01.</span>
+      <h2 class="section__title">About Me</h2>
+      <div class="section__line"></div>
+    </div>
+    <div class="about">
+      <div class="about__text">
+        <p>
+          Hi! I'm <strong>Ke Zifeng</strong>, an undergraduate student at
+          <strong>Harbin Institute of Technology (Shenzhen)</strong>. I am currently building a
+          strong foundation in computer science, with a particular focus on
+          <strong>data structures</strong> and algorithms.
+        </p>
+        <p>
+          I enjoy breaking complex problems into simple, elegant solutions. Whether it is choosing
+          the right data structure, analyzing time and space complexity, or writing clean and
+          maintainable code, I care about the details that make software fast and correct.
+        </p>
+        <p>
+          Here are a few of the topics I work with most often:
+        </p>
+        <ul class="about__list">
+          <li>Arrays &amp; Linked Lists</li>
+          <li>Stacks, Queues &amp; Deques</li>
+          <li>Hash Tables &amp; Maps</li>
+          <li>Trees, Heaps &amp; Graphs</li>
+          <li>Sorting &amp; Searching</li>
+          <li>Dynamic Programming</li>
+        </ul>
+      </div>
+      <div class="about__card">
+        <div class="about__avatar">KZ</div>
+        <div class="about__meta">
+          <span class="about__name">Ke Zifeng</span>
+          <span class="about__role">Undergraduate Student</span>
+          <span class="about__school">HITSZ · Computer Science</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education">
+    <div class="section__head">
+      <span class="section__num">02.</span>
+      <h2 class="section__title">Education</h2>
+      <div class="section__line"></div>
+    </div>
+    <div class="edu">
+      <div class="edu__card">
+        <div class="edu__badge">B.Eng.</div>
+        <div class="edu__content">
+          <h3 class="edu__school">Harbin Institute of Technology (Shenzhen)</h3>
+          <p class="edu__degree">Undergraduate · Bachelor of Engineering</p>
+          <p class="edu__desc">
+            Pursuing an undergraduate degree with a strong emphasis on data structures,
+            algorithms, and systems programming. Building a rigorous foundation in computer
+            science fundamentals.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="section__head">
+      <span class="section__num">03.</span>
+      <h2 class="section__title">Tech Stack &amp; Skills</h2>
+      <div class="section__line"></div>
+    </div>
+    <p class="section__lead">Data structures I know and use.</p>
+    <div class="skills" id="skillsGrid"></div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--center" id="contact">
+    <div class="section__head section__head--center">
+      <span class="section__num">04.</span>
+      <h2 class="section__title">Get In Touch</h2>
+    </div>
+    <p class="contact__text">
+      I'm always open to new opportunities, collaborations, and interesting conversations.
+      Feel free to reach out.
+    </p>
+    <a class="btn btn--primary" href="mailto:hello@kefeng.dev">Say Hello</a>
+    <div class="contact__socials">
+      <a href="https://github.com/kzf666-byte" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Designed &amp; built by <strong>Ke Zifeng</strong> · © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
